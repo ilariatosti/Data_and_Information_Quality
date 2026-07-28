@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+seaborn
+matplotlib
+ydata-profiling
+recordlinkage
+mlxtend
+efficient-apriori
+plotly
